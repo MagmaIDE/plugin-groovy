@@ -9,7 +9,6 @@
    :languages ["groovy"]
    :extensions {"groovy" ["groovy" "gradle" "jenkinsfile"]}
    :filenames {"groovy" ["Jenkinsfile"]}
-   :lsp {"groovy" {:markers ["build.gradle" "settings.gradle" "Jenkinsfile"] :single-file true}}
    :toolchain {:id "groovy.gradle"
                :language "groovy"
                :detect ["build.gradle" "build.gradle.kts"]

@@ -3,8 +3,6 @@
 # those capabilities when it later fires.
 
 (semantic/register-provider "groovy" "treesitter")
-(semantic/register-provider "groovy" "lsp")
-
 # ── Fallback highlighting ────────────────────────────────────────────────────
 
 (syntax/define-rules "groovy"
@@ -33,8 +31,6 @@
 
 # ── Formatting ───────────────────────────────────────────────────────────────
 
-(formatter/register "groovy" {:command "npm-groovy-lint" :args @["--format" "-"]})
-
 # ── Groovy IDE commands ──────────────────────────────────────────────────────
 
 (command/define "groovy-run-current-file"
@@ -56,3 +52,5 @@
 
 (keymap/set "g t" "lsp-type-definition" :groovy-mode)
 (keymap/set "space c r" "groovy-run-current-file" :groovy-mode)
+
+(dofile (string (dyn :magma/plugin-dir) "/intel.janet"))
